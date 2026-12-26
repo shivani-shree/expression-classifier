@@ -1,0 +1,10 @@
+torch>=2.2
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+# Pinned below 5: OpenCV 5 moved the Haar face detector (CascadeClassifier)
+# into a contrib-only module, and our face detection relies on it.
+opencv-python>=4.9,<5
+tqdm>=4.66
+pytest>=8.0
